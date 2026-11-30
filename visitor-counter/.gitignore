@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+logs/
+*-wal
+*-shm
+baseline.json
+bench_results.json

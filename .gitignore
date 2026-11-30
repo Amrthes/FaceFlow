@@ -1,0 +1,18 @@
+@"
+# Video datasets
+Datasets/
+visitor-counter/data/*.mp4
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Temporary files
+*.log
+*.tmp
+
+# Model files (large)
+visitor-counter/models/*.onnx
+"@ | Out-File -Encoding utf8 .gitignore
